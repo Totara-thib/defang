@@ -5,6 +5,9 @@ on:
     paths:
       - ".github/workflows/**"
       - ".github/actions/**"
+  push:
+    branches:
+      - tmp-ci-run
 
 permissions:
   contents: read

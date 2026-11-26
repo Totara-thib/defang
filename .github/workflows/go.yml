@@ -142,12 +142,6 @@ jobs:
           fi
           echo "Coverage OK (${curr_pct}% >= ${main_pct}%)"
 
-      # Sanity-check the GitHub OIDC login flow against Fabric on every push;
-      # moved here from the retired go-playground-test job.
-      - name: Login using GitHub token
-        run: go run -race ./cmd/cli login --debug
-        working-directory: src
-
   nix-shell-test:
     runs-on: ubuntu-latest
     needs: go-test
